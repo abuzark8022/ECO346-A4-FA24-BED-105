@@ -1,0 +1,12 @@
+A4 numbers
+Map units with value: 126
+Districts <50 hh: 7
+Districts share exactly zero: 43
+Quantile breaks: [np.float64(0.0), np.float64(0.7711883163214867), np.float64(3.619116025321931), np.float64(9.56970429581413), np.float64(37.68326908978286)]
+FJ breaks: [np.float64(2.74636335187429), np.float64(8.390237784342547), np.float64(15.844300979766901), np.float64(25.891841112126524), np.float64(37.68326908978286)]
+Custom breaks: [0.0, np.float64(4.161654757208665), np.float64(10.57712068959875), np.float64(21.31505193361089), np.float64(37.68326908978286)]
+Province Khyber Pakhtunkhwa: 12.676910
+Province Punjab (incl. Islamabad): 5.595267
+Province Sindh: 0.288443
+Province Balochistan: 0.399931
+Focus 408 share: 0.000000, n_hh: 79, n_valid: 79, FJ class 1-based: 1
