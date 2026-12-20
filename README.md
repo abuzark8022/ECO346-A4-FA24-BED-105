@@ -111,7 +111,7 @@ My custom scheme isolates exact zeros as their own class, honestly separating th
 
 ### Q3.3 What the Province Map Hides (≤80 words)
 
-The province map hides dramatic within-province inequality. Punjab's **5.6%** average severely misrepresents **Gujrat (29.1%)** and **Sialkot (15.8%)**, while masking many zero or low-remittance southern districts. In Khyber Pakhtunkhwa, the **12.7%** average conceals extreme hotspots like **Hangu (37.7%)**, **Kurram (36.1%)**, and **Swat (30.0%)** alongside much lower districts. Even Balochistan's **0.4%** average hides that 22 of 28 surveyed districts are exactly zero while **Nushki reaches 2.3%** (only 1 of 52 households).
+The province map hides dramatic within-province inequality. Punjab's **5.6%** average severely misrepresents **Gujrat (29.1%)** and **Sialkot (15.8%)**, while masking low-remittance districts (down to **0.5%** in Nankana Sahib). In Khyber Pakhtunkhwa, the **12.7%** average conceals extreme hotspots like **Hangu (37.7%)**, **Kurram (36.1%)**, and **Swat (30.0%)** alongside much lower districts (**Lakki Marwat 1.8%**). Even Balochistan's **0.4%** average hides that 22 of 28 surveyed districts are exactly zero while **Nushki reaches 2.3%** (1 of 52 households).
 
 ---
 
@@ -139,7 +139,7 @@ No. A district share of zero does not prove that no household in the district re
 
 1. **Classification obscures a critical threshold:** Fisher–Jenks merges all **43 exact-zero districts** with **28 positive districts** (up to 2.75%) into a single bottom class (`n = 71`), erasing the distinction between *none observed* and *some observed*.
 2. **Sample-size reliability is visually unencoded:** The seven Balochistan districts with **fewer than 50 households** (e.g., Sherani `n = 26`, Duki and Shaheed Sikandar Abad `n = 37`) carry the same visual weight as large samples like **Lahore (`n = 706`)** and **Faisalabad (`n = 597`)**.
-3. **Area bias and loss of exact precision:** Vast, sparsely populated Balochistan districts dominate map area while compact high-remittance KP and northern Punjab districts shrink visually; discrete class colors also hide exact values and wide within-class spread (e.g., Hangu 37.7% vs. Buner 25.9% both fall in Class 5).
+3. **Area bias and loss of exact precision:** Vast, sparsely populated Balochistan districts dominate map area while compact high-remittance KP and northern Punjab districts shrink visually; discrete class colors also hide exact values and wide within-class spread (e.g., Hangu 37.7% vs. Lower Dir 27.8% both fall in Class 5).
 
 ### Redesigned Figure: Sorted Dot / Lollipop Plot of All 126 Districts
 
