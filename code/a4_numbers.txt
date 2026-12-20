@@ -1,12 +1,64 @@
-A4 numbers
-Map units with value: 126
-Districts <50 hh: 7
-Districts share exactly zero: 43
-Quantile breaks: [np.float64(0.0), np.float64(0.7711883163214867), np.float64(3.619116025321931), np.float64(9.56970429581413), np.float64(37.68326908978286)]
-FJ breaks: [np.float64(2.74636335187429), np.float64(8.390237784342547), np.float64(15.844300979766901), np.float64(25.891841112126524), np.float64(37.68326908978286)]
-Custom breaks: [0.0, np.float64(4.161654757208665), np.float64(10.57712068959875), np.float64(21.31505193361089), np.float64(37.68326908978286)]
-Province Khyber Pakhtunkhwa: 12.676910
-Province Punjab (incl. Islamabad): 5.595267
-Province Sindh: 0.288443
-Province Balochistan: 0.399931
-Focus 408 share: 0.000000, n_hh: 79, n_valid: 79, FJ class 1-based: 1
+ECO346 A4 Verified Numbers (FA24-BED-105)
+================================================
+Total households: 19556 (valid: 19537, missing: 19)
+Map units with value: 126/133 (7 unsurveyed)
+Districts < 50 hh: 7
+Districts share == 0: 43 (positive: 83)
+Quantile breaks (upper, %): [0.0, 0.7712, 3.6191, 9.5697, 37.6833]
+Quantile counts: [43, 8, 25, 25, 25]
+Fisher-Jenks breaks (upper, %): [2.7464, 8.3902, 15.8443, 25.8918, 37.6833]
+Fisher-Jenks counts: [71, 28, 16, 6, 5] (class 1 = 43 zeros + 28 positives)
+Custom breaks (upper, %): [0.0, 4.1617, 10.5771, 21.3151, 37.6833]
+Custom counts: [43, 38, 22, 15, 8]
+Province Khyber Pakhtunkhwa (pslm_prov=1): 12.676910%
+Province Punjab (incl. Islamabad) (pslm_prov=2): 5.595267%
+Province Sindh (pslm_prov=3): 0.288443%
+Province Balochistan (pslm_prov=4): 0.399931%
+Focus k=105: Jaffarabad (408) share=0.000000%, n_hh=79, n_valid=79, n_pos=0, FJ class (1-based)=1
+
+Districts with < 50 households:
+ dist_code              district  n_hh  share
+       401                Awaran    46    0.0
+       405                  Duki    37    0.0
+       406                Gwadar    49    0.0
+       415                 Kohlu    44    0.0
+       416               Lasbela    43    0.0
+       427 Shaheed Sikandar Abad    37    0.0
+       428               Sherani    26    0.0
+
+Top 10 districts overall:
+ dist_code         district  pslm_prov     share  n_hh  n_pos
+       109            Hangu        1.0 37.683269    87     37
+       115           Kurram        1.0 36.105658    65     25
+       129             Swat        1.0 30.024574   132     42
+       210           Gujrat        2.0 29.076332   255     73
+       117        Lower Dir        1.0 27.752839   170     49
+       105           Bunair        1.0 25.891841    78     19
+       122 North Waziristan        1.0 23.790680    74     15
+       132        Upper Dir        1.0 23.453505   155     36
+       128            Swabi        1.0 21.315052   158     34
+       118         Malakand        1.0 18.820624    82     16
+
+Top 5 Balochistan districts:
+ dist_code       district    share  n_hh  n_pos
+       421         Nushki 2.315808    52      1
+       418        Mastung 1.457659    62      1
+       426         Quetta 1.252208   189      3
+       411          Kalat 1.172870    80      1
+       424 Qilla Abdullah 0.776120    71      1
+
+Top 5 Sindh districts:
+ dist_code             district    share  n_hh  n_pos
+       312             Kashmore 2.032933    91      1
+       308         Karachi East 1.229032   281      4
+       313             Khairpur 0.947265   232      2
+       321 Shaheed Banazir Abad 0.864499   165      1
+       320           Shahdadkot 0.771188   127      1
+
+Top 5 Punjab (incl. Islamabad) districts:
+ dist_code        district     share  n_hh  n_pos
+       210          Gujrat 29.076332   255     73
+       235         Sialkot 15.844301   216     35
+       213          Jehlum 14.021730   158     22
+       209      Gujranwala 13.066939   368     49
+       221 Mandi Bahauddin 12.841760   142     20
